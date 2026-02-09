@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #222;
+  background: #f5f7fa;
+}
+
+.site-header,
+.site-footer {
+  background: #0b3d91;
+  color: #fff;
+  padding: 1rem 5%;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem 5%;
+}
+
+.hero {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.btn.primary {
+  background: #0b3d91;
+  color: #fff;
+}
+
+.btn.secondary {
+  background: #fff;
+  color: #0b3d91;
+  border: 1px solid #0b3d91;
+}
+
+.highlights,
+.program-grid,
+.contact-grid,
+.pricing {
+  display: grid;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.highlights {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.program-grid,
+.pricing,
+.contact-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.highlight,
+.programs section,
+.online section,
+.payment section,
+.contact section,
+.faq section {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.form {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  max-width: 600px;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border-radius: 4px;
+  border: 1px solid #ccd0d5;
+  font-size: 0.95rem;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+.site-footer a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0b3d91;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .hero-text h1 {
+    font-size: 1.6rem;
+  }
+}
